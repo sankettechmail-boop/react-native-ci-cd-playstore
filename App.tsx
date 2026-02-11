@@ -18,7 +18,7 @@ function App() {
   return (
     <SafeAreaProvider>
       <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-        <Text>App deploymentttt</Text>
+        <Text>App deplxxxxxxxdddntttt</Text>
       </View>
     </SafeAreaProvider>
   );
