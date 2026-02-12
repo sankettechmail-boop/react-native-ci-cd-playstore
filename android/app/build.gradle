@@ -93,10 +93,13 @@ android {
             keyPassword 'android'
         }
          release {
-        storeFile file(MYAPP_UPLOAD_STORE_FILE)
-        storePassword MYAPP_UPLOAD_STORE_PASSWORD
-        keyAlias MYAPP_UPLOAD_KEY_ALIAS
-        keyPassword MYAPP_UPLOAD_KEY_PASSWORD
+        storeFile file('my-upload-key.keystore')
+        storePassword 'Sanket@2001'
+        keyAlias 'my-key-alias'
+        keyPassword 'Sanket@2001'
+
+    
+
     }
     }
     buildTypes {
